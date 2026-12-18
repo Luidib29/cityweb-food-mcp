@@ -1,5 +1,7 @@
 # CityWeb Food MCP
 
+[![M8ven](https://m8ven.ai/badge/mcp/luidib29-cityweb-food-mcp-c8u8x7)](https://m8ven.ai/mcp/luidib29/cityweb-food-mcp)
+
 Server MCP in Python per costruire siti web su misura per le attività
 locali (paninerie, pizzerie, ristoranti, gastronomie, bar e altre attività
 di quartiere), con le precauzioni di sicurezza dette in modo onesto.
