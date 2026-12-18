@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cityweb-food-mcp"
+version = "0.1.0"
+description = "Server MCP in Python per siti web su misura per attività locali: audit presenza online, menu/listino, preventivo mini-sito, messaggio di contatto e checklist delle precauzioni di sicurezza. Strumenti in sola lettura, senza rete. Collegato a Network Lab Italia."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Luigi Di Blasi" }]
+keywords = ["mcp", "siti-web", "attivita-locali", "sicurezza", "menu", "city-web", "network-lab-italia"]
+dependencies = ["mcp>=2.0.0"]
+
+[project.scripts]
+cityweb-food-mcp = "server:main"
+
+[tool.setuptools]
+py-modules = ["server"]
